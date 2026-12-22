@@ -21,7 +21,7 @@
         "rpungello/laravel-string-template": "^3.0|^4.0",
         "spatie/color": "^1.5",
         "spatie/laravel-package-tools": "^1.9.2",
-        "tecnickcom/tcpdf": "^6.4"
+        "tecnickcom/tcpdf": "^6.4|^7.0"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.8",
